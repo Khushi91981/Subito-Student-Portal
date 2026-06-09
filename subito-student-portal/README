@@ -1,0 +1,39 @@
+# Subito Student Portal WordPress Plugin
+========================================
+
+Author: Subito Education
+Version: 1.0.0
+Description: Ultimate No-WooCommerce/No-UltimateMember Student Portal with Multi-Step Registration and Simpay Integrations.
+
+## KEY FEATURES
+- Clean OOP architecture adhering to WordPress engineering specifications.
+- 5-step registration wizard layout (Step 1: Personal, Step 2: Multi-Instrument selection, Step 3: Subscription Selection, Step 4: Code of Ethics agreement, Step 5: Inline billing checkpoint).
+- Secure, lightning-fast jQuery AJAX login/registration system with security nonces.
+- Instant autologin on onboarding.
+- Automated WordPress password generator & lost password set link dispatch email.
+- Complete conditional Simple Pay displays rendering [simpay id="67732"] (Piano Program) or [simpay id="67735"] (Private Lesson) based on user selections.
+- Premium visual SaaS Student Dashboard rendering active course schedules matching custom post type (class-schedule), inline editable profiles, and metadata dashboards.
+- Administrative Student CRM Management Panel allowing toggling payment status and quick database log audits.
+
+## SHORTCODES AVAILABLE
+- `[student_portal]`: Place this on the registration pages (e.g., `/student-portal/`).
+- `[student_dashboard]`: Place this on the locked dashboard page (e.g., `/student-dashboard/`).
+
+## CONFIGURATION METADATA
+Below are the custom user-metas created:
+- `phone`: Student callback contact.
+- `address`: Student billing location.
+- `discipline`: Array of selected courses (e.g. ['Piano', 'Violin']).
+- `selected_plan`: 'Piano Program' or 'Private Lesson'.
+- `payment_status`: 'pending' or 'paid'.
+- `registration_date`: MySQL datetime stamp of enrollment.
+
+## INSTALLATION INSTRUCTIONS
+1. Compress the `subito-student-portal` folder into a `.zip` archive.
+2. Log in to your WordPress administrative console.
+3. Move to Plugins -> Add New -> Upload Plugin and choose your created ZIP.
+4. Click Activate Plugin.
+5. Create a page with slug `student-portal` hosting `[student_portal]`.
+6. Create a page with slug `student-dashboard` hosting `[student_dashboard]`.
+7. Configure your WP Simple Pay forms (Stripe Checkout plugin) using IDs "67732" and "67735" respectively.
+8. Add schedules by going to the newly generated "Class Schedules" left-menu custom post type. Mark fields _subito_plan_type, _subito_instructor, _subito_class_date, _subito_class_time, and _subito_join_url.

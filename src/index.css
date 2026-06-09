@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #021B31;
+  --color-secondary: #FFFDD0;
+  --color-btn: #09385B;
+  --color-btn-hover: #0a4571;
+  --color-gray-text: #5b6b78;
+  --color-border-custom: #e4e9ee;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-poppins: "Poppins", "Inter", sans-serif;
+}
+
+/* custom glassmorphism & gradients matching Arena HTML */
+.bg-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.custom-radial-bg {
+  background:
+    radial-gradient(1000px 600px at 80% -10%, rgba(9,56,91,0.18), transparent),
+    radial-gradient(800px 500px at 0% 100%, rgba(255,253,208,0.35), transparent),
+    #FFFDF0;
+}
+
+@keyframes floatIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.animate-float-in {
+  animation: floatIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.5s ease forwards;
+}
+
+.animate-pop {
+  animation: pop 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Subito Student Portal",
+  "description": "WordPress student portal plugin and sandbox preview containing membership registrations, payments, and dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
